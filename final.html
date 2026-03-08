@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Al Habibi Mandi | Pre-Order</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins,sans-serif;
+}
+
+body{
+background:#fff8f2;
+color:#333;
+line-height:1.6;
+}
+
+/* HEADER */
+
+header{
+background:linear-gradient(120deg,#8b0000,#ff7b00);
+color:white;
+text-align:center;
+padding:50px 20px;
+}
+
+.logo{
+width:90px;
+border-radius:50%;
+border:4px solid white;
+margin-bottom:15px;
+}
+
+/* HERO */
+
+.hero{
+background:url("https://images.unsplash.com/photo-1604908177522-4297e2ad3b1f") center/cover no-repeat;
+height:260px;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:20px;
+color:white;
+}
+
+.hero h2{
+background:rgba(0,0,0,0.6);
+padding:15px 20px;
+border-radius:10px;
+}
+
+/* CONTAINER */
+
+.container{
+width:90%;
+max-width:900px;
+margin:auto;
+padding:40px 0;
+}
+
+.section-title{
+text-align:center;
+margin-bottom:25px;
+color:#8b0000;
+}
+
+/* MENU ACCORDION */
+
+.menu-card{
+background:white;
+border-radius:10px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+margin-bottom:12px;
+overflow:hidden;
+}
+
+.menu-header{
+padding:18px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+cursor:pointer;
+font-weight:600;
+}
+
+.menu-header:hover{
+background:#fff0e4;
+}
+
+.menu-details{
+max-height:0;
+overflow:hidden;
+transition:max-height 0.4s ease;
+padding:0 18px;
+}
+
+.menu-details ul{
+padding:10px 0;
+}
+
+.menu-details li{
+margin-bottom:6px;
+}
+
+/* HIGHLIGHT */
+
+.highlight{
+background:#ffe8d4;
+padding:20px;
+border-radius:10px;
+text-align:center;
+margin:25px 0;
+font-weight:600;
+}
+
+/* FORM */
+
+form{
+background:white;
+padding:25px;
+border-radius:10px;
+box-shadow:0 5px 10px rgba(0,0,0,0.1);
+}
+
+form label{
+font-weight:500;
+}
+
+form input,
+form select{
+width:100%;
+padding:10px;
+margin:8px 0 15px 0;
+border-radius:6px;
+border:1px solid #ddd;
+}
+
+button{
+width:100%;
+padding:14px;
+background:#ff7b00;
+border:none;
+color:white;
+font-size:16px;
+border-radius:6px;
+cursor:pointer;
+}
+
+button:hover{
+background:#e36c00;
+}
+
+.price-box{
+background:#ffe8d4;
+padding:15px;
+border-radius:8px;
+text-align:center;
+font-weight:600;
+margin-bottom:15px;
+}
+
+/* FLOAT WHATSAPP */
+
+.float{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+padding:14px 16px;
+border-radius:50%;
+font-size:22px;
+text-decoration:none;
+box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+
+footer{
+text-align:center;
+padding:20px;
+margin-top:40px;
+color:#777;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<img src="https://raw.githubusercontent.com/ashikhub23/nizcareimages/main/logo.jpeg" class="logo">
+
+<h1>Al Habibi Mandi</h1>
+<p>Homemade Mandi Biryani – Pre-Order Only</p>
+
+</header>
+
+<section class="hero">
+<h2>Authentic Homemade Mandi Biryani – Freshly Cooked with Love</h2>
+</section>
+
+<div class="container">
+
+<h2 class="section-title">Menu</h2>
+
+<div class="menu-card">
+<div class="menu-header" onclick="toggleMenu(this)">
+<span>Chicken Mandi </span>
+<span>₹150 ▼</span>
+</div>
+<div class="menu-details">
+<ul>
+<li>Arabic Mandi Rice</li>
+<li>Chicken </li>
+<li>Tomato Chutney</li>
+<li>Mayonnaise</li>
+<li>Fresh Salad</li>
+</ul>
+</div>
+</div>
+
+<div class="menu-card">
+<div class="menu-header" onclick="toggleMenu(this)">
+<span>Chicken Mandi (Quarter)</span>
+<span>₹250 ▼</span>
+</div>
+<div class="menu-details">
+<ul>
+<li>Arabic Mandi Rice</li>
+<li>Chicken Quarter</li>
+<li>Tomato Chutney</li>
+<li>Mayonnaise</li>
+<li>Fresh Salad</li>
+</ul>
+</div>
+</div>
+
+<div class="menu-card">
+<div class="menu-header" onclick="toggleMenu(this)">
+<span>Chicken Mandi (Half)</span>
+<span>₹500▼</span>
+</div>
+
+<div class="menu-details">
+<ul>
+<li>Large Mandi Rice</li>
+<li>Chicken Half</li>
+<li>Tomato Chutney</li>
+<li>Mayonnaise</li>
+<li>Fresh Salad</li>
+</ul>
+</div>
+</div>
+
+<div class="menu-card">
+<div class="menu-header" onclick="toggleMenu(this)">
+<span>Chicken Mandi (Full)</span>
+<span>₹750 ▼</span>
+</div>
+
+<div class="menu-details">
+<ul>
+<li>Large Mandi Rice</li>
+<li>Chicken (Full)</li>
+<li>Tomato Chutney</li>
+<li>Mayonnaise</li>
+<li>Fresh Salad</li>
+</ul>
+</div>
+</div>
+
+<div class="menu-card">
+<div class="menu-header" onclick="toggleMenu(this)">
+<span>Extra Mayonnaise</span>
+<span>₹30 ▼</span>
+</div>
+<div class="menu-details">
+<ul>
+<li>Extra Mayonnaise Cup</li>
+<li>Price ₹30</li>
+</ul>
+</div>
+</div>
+
+<div class="highlight">
+Limited plates available per day – Pre-book early.
+</div>
+
+<h2 class="section-title">Pre-Order Booking</h2>
+
+<form id="orderForm">
+
+<label>Customer Name</label>
+<input type="text" id="name" required>
+
+<label>Phone Number</label>
+<input type="tel" id="phone" required>
+
+<label>Select Item</label>
+<select id="item" onchange="calculatePrice()">
+<option value="150">Chicken Mandi </option>
+<option value="250">Chicken Mandi ( Quater )</option>
+<option value="500">Chicken Mandi ( Half )</option>
+<option value="750">Chicken Mandi ( Full )</option>
+</select>
+
+<label>Quantity</label>
+<input type="number" id="qty" value="1" min="1" onchange="calculatePrice()">
+
+<label>Extra Mayonnaise (₹30 each)</label>
+<select id="mayo" onchange="toggleMayoQty();calculatePrice()">
+<option>No</option>
+<option>Yes</option>
+</select>
+
+<div id="mayoQtyBox" style="display:none">
+
+<label>Mayonnaise Quantity</label>
+<input type="number" id="mayoQty" value="1" min="1" onchange="calculatePrice()">
+
+</div>
+
+<label>Order Type</label>
+<select id="orderType">
+<option>Pickup</option>
+<option>Delivery</option>
+</select>
+
+<div class="price-box">
+Total Price: ₹<span id="totalPrice">120</span>
+</div>
+
+<button type="submit">Book Now on WhatsApp</button>
+
+</form>
+
+</div>
+
+<footer>
+© 2026 Al Habibi Mandi
+</footer>
+
+<a class="float" href="https://wa.me/919629534954">💬</a>
+
+<script>
+
+function toggleMenu(element){
+let details = element.nextElementSibling
+details.style.maxHeight = details.style.maxHeight ? null : details.scrollHeight + "px"
+}
+
+function toggleMayoQty(){
+let mayo=document.getElementById("mayo").value
+document.getElementById("mayoQtyBox").style.display = mayo==="Yes" ? "block":"none"
+}
+
+function calculatePrice(){
+
+let itemPrice=parseInt(document.getElementById("item").value)
+let qty=parseInt(document.getElementById("qty").value)
+
+let mayo=document.getElementById("mayo").value
+let mayoQty=parseInt(document.getElementById("mayoQty").value)
+
+let total=itemPrice*qty
+
+if(mayo==="Yes"){
+total+=mayoQty*30
+}
+
+document.getElementById("totalPrice").innerText=total
+}
+
+document.getElementById("orderForm").addEventListener("submit",function(e){
+
+e.preventDefault()
+
+let name=document.getElementById("name").value
+let phone=document.getElementById("phone").value
+let item=document.getElementById("item").selectedOptions[0].text
+let qty=document.getElementById("qty").value
+let mayo=document.getElementById("mayo").value
+let mayoQty=document.getElementById("mayoQty").value
+let orderType=document.getElementById("orderType").value
+let total=document.getElementById("totalPrice").innerText
+
+let mayoText = mayo==="Yes" ? mayoQty+" cup(s)" : "No"
+
+let message=
+`🍗 Al Habibi Mandi Order
+
+Name: ${name}
+Phone: ${phone}
+
+Item: ${item}
+Quantity: ${qty}
+
+Extra Mayonnaise: ${mayoText}
+
+Order Type: ${orderType}
+
+Total Price: ₹${total}
+
+Location: Trichy`
+
+let url=`https://wa.me/919629534954?text=${encodeURIComponent(message)}`
+
+window.open(url,"_blank")
+
+})
+
+calculatePrice()
+
+</script>
+
+</body>
+</html>
